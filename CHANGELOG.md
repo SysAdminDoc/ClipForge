@@ -2,6 +2,11 @@
 
 All notable changes to ClipForge will be documented in this file.
 
+## Unreleased
+
+### Fixed
+- Opening the browser version no longer deletes the offline copies of other sites hosted at the same address.
+
 ## [v0.5.5] (2026-09-07)
 
 ### Added
